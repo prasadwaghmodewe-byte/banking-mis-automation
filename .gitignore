@@ -1,0 +1,36 @@
+.gitignore# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Credentials and environment variables
+.env
+.env.*
+!.env.example
+
+# Airflow runtime
+airflow.db
+airflow.db-*
+airflow.cfg
+airflow/logs/
+logs/
+
+# Generated reports
+reports/*
+!reports/.gitkeep
+
+# Generated data
+data/inbound/*
+data/processed/*
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
